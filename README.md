@@ -42,3 +42,9 @@ IP: 0.0.0.0/0
 
 user : username: substring, password: substring
 connectionString: mongodb+srv://substring:<db_password>@cluster0.uztjnzo.mongodb.net/
+
+
+MONGO_DB_URL=mongodb+srv://substring:substring@cluster0.uztjnzo.mongodb.net/
+NEXT_PUBLIC_API_URL=http://localhost:3000
+BCRYPT_SALT=10
+JWT_KEY=klkklklklkskjskjkjkjkjs
